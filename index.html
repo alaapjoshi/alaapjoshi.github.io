@@ -287,8 +287,10 @@
               digitizes paper records.
             </p>
             <p>
-              Right now I'm a research assistant at Robert Wood Johnson Medical School, where I
-              segment fluorescence microscopy images with Python and Cellpose. I'm also on the board
+              I also build backend systems from scratch, like a payments ledger that never
+              double-charges on a retry and a job queue that recovers from crashed workers. This
+              past summer I was a research assistant at Robert Wood Johnson Medical School,
+              segmenting fluorescence microscopy images with Python and Cellpose. I'm on the board
               of the Rutgers Organization of Cloud Computing, teaching AWS and Azure.
             </p>
             <p class="interests-label">Outside of code</p>
@@ -316,7 +318,7 @@
               <li class="role reveal">
                 <div class="role__head">
                   <h3>Undergraduate Research Assistant</h3>
-                  <span class="role__date">Jul 2026 – Present</span>
+                  <span class="role__date">Jul 2026 – Sep 2026</span>
                 </div>
                 <p class="role__org">Robert Wood Johnson Medical School</p>
                 <ul>
@@ -402,6 +404,7 @@
               <button class="filter" data-filter="ml" aria-pressed="false">ML / Vision</button>
               <button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
               <button class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
+              <button class="filter" data-filter="backend" aria-pressed="false">Backend</button>
             </div>
           </div>
 
@@ -495,6 +498,38 @@
               </ul>
               <div class="card__links">
                 <a href="https://devpost.com/software/pt-home" target="_blank" rel="noopener">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="backend">
+              <p class="badge badge--plain">Personal project</p>
+              <h3 class="card__title">Payments Ledger</h3>
+              <p class="card__body">
+                A double-entry ledger with idempotency keys, so retries never double-charge and a
+                reused key with a new amount is rejected. A 5-thread test shows spends cannot
+                overdraw, and a reconcile check verifies entries net to zero.
+              </p>
+              <ul class="tags">
+                <li>Python</li><li>SQLite</li><li>Idempotency</li>
+              </ul>
+              <div class="card__links">
+                <a href="https://github.com/alaapjoshi/payments-ledger" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="backend">
+              <p class="badge badge--plain">Personal project</p>
+              <h3 class="card__title">Durable Job Queue</h3>
+              <p class="card__body">
+                A SQLite job queue with atomic claims, expiring leases that recover crashed
+                workers, backoff retries, a dead-letter state, and a token-bucket rate limiter.
+                Retry and crash-recovery paths are tested with an injected clock.
+              </p>
+              <ul class="tags">
+                <li>Python</li><li>SQLite</li><li>Rate limiting</li>
+              </ul>
+              <div class="card__links">
+                <a href="https://github.com/alaapjoshi/durable-job-queue" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
               </div>
             </article>
           </div>
