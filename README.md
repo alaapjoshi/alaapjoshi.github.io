@@ -7,11 +7,13 @@
 ![Project cover](docs/images/cover.png)
 
 ## About
+
 A resume lists projects, but it can't link to them or show what they look like. This site puts everything in one place: research and internship experience, award-winning hackathon projects with links to code and Devpost, and the tools I use. It's plain HTML, CSS, and JavaScript with no framework and no build step. The full content is in the HTML, so it loads fast, works without JavaScript, and is easy for search engines to read.
 
 **Live:** [alaapjoshi.github.io](https://alaapjoshi.github.io)
 
 ## Features
+
 - Shows my name, pitch, key numbers (15 hackathon awards, 22 hackathons, Top 10 at MIT), and featured award-winning projects in a hero over an aurora background.
 - Styles panels as frosted glass over a dark base that keeps text readable.
 - Filters projects by award winners, ML / vision, mobile, and hardware.
@@ -21,18 +23,20 @@ A resume lists projects, but it can't link to them or show what they look like. 
 - Respects `prefers-reduced-motion` and includes a skip link and visible focus rings for keyboard users.
 
 ## Gallery
+
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-1.png" alt="Earlier hero design with the name Alaap Joshi over a mountain photo, a one-line pitch, buttons, and three stat cards" /><br /><sub>The hero: name, pitch, profile links, and key numbers (earlier design)</sub></td>
-    <td width="50%"><img src="docs/images/gallery-2.png" alt="Projects section filtered to award winners, showing Haven, Intellibin, ZardonVision, and SustainableSwap with gold prize badges" /><br /><sub>Projects filtered to award winners</sub></td>
+    <td width="50%"><img src="docs/images/gallery-1.png" alt="Earlier portfolio hero with Alaap Joshi’s name, a mountain backdrop, profile links, and three stat cards" /><br /><sub>The earlier hero with the pitch, profile links, and hackathon stats</sub></td>
+    <td width="50%"><img src="docs/images/gallery-2.png" alt="Projects filtered to award winners, with prize badges on Haven, Intellibin, ZardonVision, and SustainableSwap" /><br /><sub>Projects filtered to award winners</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-3.png" alt="Experience section with cards for Robert Wood Johnson Medical School, Ipser Labs, and theCoderSchool" /><br /><sub>Experience cards with dates and results</sub></td>
-    <td width="50%"><img src="docs/images/gallery-4.png" alt="Three phone screens: the hero, the open full-screen menu, and the project cards" /><br /><sub>The mobile layout and menu</sub></td>
+    <td width="50%"><img src="docs/images/gallery-3.png" alt="Experience cards for Robert Wood Johnson Medical School, Ipser Labs, and theCoderSchool" /><br /><sub>Experience cards with roles, dates, and results</sub></td>
+    <td width="50%"><img src="docs/images/gallery-4.png" alt="Three phone screenshots showing the earlier portfolio hero, the open full-screen menu, and project cards" /><br /><sub>The mobile layout and full-screen menu</sub></td>
   </tr>
 </table>
 
 ## Tech Stack
+
 | Layer | Technology |
 |---|---|
 | Frontend | HTML5, CSS3 (custom properties, grid, flexbox), vanilla JavaScript |
@@ -43,15 +47,18 @@ A resume lists projects, but it can't link to them or show what they look like. 
 ## Getting Started
 
 ### Prerequisites
+
 - Python 3 (or any static file server). Nothing to install.
 
 ### Installation
+
 ~~~bash
 git clone https://github.com/alaapjoshi/alaapjoshi.github.io.git
 cd alaapjoshi.github.io
 ~~~
 
 ### Usage
+
 ~~~bash
 python3 -m http.server 8000
 ~~~
@@ -67,6 +74,7 @@ To update content:
 | The resume | replace `assets/Alaap_Joshi_Resume.pdf`, keeping the filename |
 
 ## Project Structure
+
 ~~~text
 alaapjoshi.github.io/
   index.html      # All page content
@@ -81,6 +89,7 @@ alaapjoshi.github.io/
 ~~~
 
 ## How It Works
+
 Everything a visitor or crawler needs is already in `index.html`. The stylesheet handles layout and the dark theme. `main.js` only adds behavior on top: it adds a `js` class to `<html>`, which turns on the scroll-reveal styles, so content never stays hidden if the script fails. The project filters read each card's `data-tags` and toggle its `hidden` attribute.
 
 ~~~mermaid
@@ -94,13 +103,16 @@ flowchart LR
 ~~~
 
 ## Future Improvements
+
 - Add a page per project with its cover and gallery images.
 - Retake the README gallery screenshots to match the current glass design.
 - Run a GitHub Action that checks for broken links on every push.
 
 ## Author
+
 **Alaap Joshi** - Computer Science + Data Science, Rutgers University-New Brunswick
 [GitHub](https://github.com/alaapjoshi) | [LinkedIn](https://linkedin.com/in/alaapjoshi)
 
 ## License
+
 MIT. See [LICENSE](LICENSE).
