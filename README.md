@@ -12,7 +12,8 @@ A resume lists projects, but it can't link to them or show what they look like. 
 **Live:** [alaapjoshi.github.io](https://alaapjoshi.github.io)
 
 ## Features
-- Shows my name, pitch, and key numbers (15 hackathon awards, 22 hackathons, Top 10 at MIT) on a full-screen hero.
+- Shows my name, pitch, key numbers (15 hackathon awards, 22 hackathons, Top 10 at MIT), and featured award-winning projects in a hero over an aurora background.
+- Styles panels as frosted glass over a dark base that keeps text readable.
 - Filters projects by award winners, ML / vision, mobile, and hardware.
 - Highlights the nav link for the section you're reading, and reveals sections as you scroll.
 - Adapts to phones with a full-screen menu that closes with Escape or a tap.
@@ -22,7 +23,7 @@ A resume lists projects, but it can't link to them or show what they look like. 
 ## Gallery
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/gallery-1.png" alt="Hero section with the name Alaap Joshi over a misty mountain photo, a one-line pitch, buttons, and three stat cards" /><br /><sub>The hero: name, pitch, profile links, and key numbers</sub></td>
+    <td width="50%"><img src="docs/images/gallery-1.png" alt="Earlier hero design with the name Alaap Joshi over a mountain photo, a one-line pitch, buttons, and three stat cards" /><br /><sub>The hero: name, pitch, profile links, and key numbers (earlier design)</sub></td>
     <td width="50%"><img src="docs/images/gallery-2.png" alt="Projects section filtered to award winners, showing Haven, Intellibin, ZardonVision, and SustainableSwap with gold prize badges" /><br /><sub>Projects filtered to award winners</sub></td>
   </tr>
   <tr>
@@ -35,7 +36,7 @@ A resume lists projects, but it can't link to them or show what they look like. 
 | Layer | Technology |
 |---|---|
 | Frontend | HTML5, CSS3 (custom properties, grid, flexbox), vanilla JavaScript |
-| Fonts | Space Grotesk, Inter, JetBrains Mono (Google Fonts) |
+| Fonts | Inter (Google Fonts) with a system font fallback |
 | Hosting | GitHub Pages |
 | Tools | Playwright (README images), VS Code |
 
@@ -72,7 +73,7 @@ alaapjoshi.github.io/
   404.html        # Shown by GitHub Pages for missing URLs
   css/style.css   # Design tokens first, then one block per section
   js/main.js      # Nav, active-section highlight, scroll reveal, project filters
-  img/            # Hero photo and favicon
+  img/            # Social preview image (hero.jpg) and favicon
   assets/         # Resume PDF
   docs/images/    # README cover and gallery (src/ holds the HTML they render from)
   robots.txt      # Lets crawlers index the site
@@ -94,11 +95,11 @@ flowchart LR
 
 ## Future Improvements
 - Add a page per project with its cover and gallery images.
-- Serve the hero photo as WebP at multiple sizes to cut the first-load size.
+- Retake the README gallery screenshots to match the current glass design.
 - Run a GitHub Action that checks for broken links on every push.
 
 ## Author
-**Alaap Joshi** - Computer Science and Data Science, Rutgers University-New Brunswick
+**Alaap Joshi** - Computer Science + Data Science, Rutgers University-New Brunswick
 [GitHub](https://github.com/alaapjoshi) | [LinkedIn](https://linkedin.com/in/alaapjoshi)
 
 ## License
