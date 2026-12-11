@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboWatch · Alaap Joshi</title>
+    <meta name="description" content="Record robot performance and pit observations on your phone for FIRST Robotics Competition." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/robowatch/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RoboWatch · Alaap Joshi" />
+    <meta property="og:description" content="Record robot performance and pit observations on your phone for FIRST Robotics Competition." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/robowatch/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/robowatch/banner.png" />
+    <meta property="og:image:alt" content="RoboWatch, a mobile scouting app for FIRST Robotics Competition" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">FRC scouting app</p>
+        <h1 class="hero__title">RoboWatch</h1>
+        <p class="hero__lede">RoboWatch helps FIRST Robotics Competition (FRC) scouts record match performance and pit observations from their phones.</p>
+        <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firestore</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/robowatch">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/robowatch/banner.png" alt="RoboWatch, a mobile scouting app for FIRST Robotics Competition" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>commits</dt><dd>49</dd></div>
+          <div class="stat"><dt>lines of code</dt><dd>6.1k</dd></div>
+          <div class="stat"><dt>export fields</dt><dd>21</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>6 match scouting screens</strong> cover Setup, Auto, Teleop, Endgame, Notes, and Final. Scouts tap the field map to log Amp and Speaker attempts in Auto and Teleop, with undo for the last entry.</li>
+          <li><strong>21 fields per match export</strong> capture team and match details, shot locations and outcomes, endgame actions, and scout notes. The Final screen turns the record into a QR code for offline handoff.</li>
+          <li><strong>2 Firestore collections</strong> store match and pit records. The pit form captures robot dimensions, drive train, source and ground pickup, and human player accuracy.</li>
+          <li><strong>Team lookup</strong> shows event history, per-match scores, averages, and score charts from The Blue Alliance.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-1.webp" alt="Three phone screens: the Select Scouting Type menu, the Setup page with student ID, match and team number fields, and the Notes page with stability and aggression sliders" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The scouting menu, Setup page, and Notes page of the six-step match form</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-2.webp" alt="Two phone screens of the Auto page: the Select Outcome dialog with Amp, Speaker, Success, and Failure, and the field map with logged shots and an Undo button" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Tapping the field map opens an outcome dialog, then the shot appears on the map</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-3.webp" alt="Phone screen of the Final page with a large QR code, a Send Data to Firestore button, and a Clear All Data button" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The Final page shows the match record as a QR code, with send and clear buttons</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-4.webp" alt="Phone screen of the Pit Scouting form with team number, height, dimensions, and a drive train choice of swerve, tank, mecanum, or other" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The pit scouting form with team number, size, and drive train fields</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-5.webp" alt="Three phone screens: the RoboRaiders team profile with event list, a Chart of Scores for the Brunswick Eruption event, and average and per-match results" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The Blue Alliance lookup: team profile, an event score chart, and match results</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/robowatch/gallery-6.webp" alt="Architecture diagram linking the scout and the RoboWatch app to AsyncStorage, Cloud Firestore, the team server, and The Blue Alliance API" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The app and the data sources it connects to</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

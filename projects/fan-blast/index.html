@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fan Blast · Alaap Joshi</title>
+    <meta name="description" content="Load your Mac’s CPU to hear the fans and check how your cooling responds." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/fan-blast/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fan Blast · Alaap Joshi" />
+    <meta property="og:description" content="Load your Mac’s CPU to hear the fans and check how your cooling responds." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/fan-blast/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/fan-blast/banner.png" />
+    <meta property="og:image:alt" content="Fan Blast, a macOS CPU load utility" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">macOS utility</p>
+        <h1 class="hero__title">Fan Blast</h1>
+        <p class="hero__lede">Fan Blast is a one-button macOS app for curious Mac owners who want to hear their fans spin up under CPU load.</p>
+        <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>macOS</li><li>GNU Make</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/fan-blast">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/fan-blast/banner.png" alt="Fan Blast, a macOS CPU load utility" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Window countdown</dt><dd>60 s</dd></div>
+          <div class="stat"><dt>Lines of Swift</dt><dd>97</dd></div>
+          <div class="stat"><dt>CPU test threshold</dt><dd>&gt;300%</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>One worker thread per active CPU core</strong> starts when you click <strong>Blast the fans</strong>.</li>
+          <li><strong>60-second countdown</strong> in the window, with a <strong>Stop</strong> button and automatic stop when macOS reports a change to serious or critical thermal state.</li>
+          <li><strong>97 lines of Swift</strong> cover the interface, CPU workers, thermal monitor, and headless mode.</li>
+          <li><strong>Over 300% CPU</strong> is the smoke test’s pass threshold. The test samples CPU usage during a four-second headless run.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/fan-blast/gallery-1.webp" alt="Flow diagram from the Blast the fans button through Blaster and worker threads to macOS fan response" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>How a click starts the CPU load.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/fan-blast/gallery-2.webp" alt="Flow diagram showing the Stop button, countdown, and thermal state as triggers for stopping worker threads" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>How a windowed run ends.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

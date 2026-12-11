@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beam · Alaap Joshi</title>
+    <meta name="description" content="Find and open Mac apps with Command-Space and a few letters." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/beam/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Beam · Alaap Joshi" />
+    <meta property="og:description" content="Find and open Mac apps with Command-Space and a few letters." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/beam/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/beam/banner.png" />
+    <meta property="og:image:alt" content="Beam, a macOS app launcher showing search results for sa" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Native macOS launcher</p>
+        <h1 class="hero__title">Beam</h1>
+        <p class="hero__lede">Beam is a native macOS launcher that opens your apps with Command-Space and a few letters.</p>
+        <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>AppKit</li><li>Carbon</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/beam">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/beam/banner.png" alt="Beam, a macOS app launcher showing search results for sa" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>lines of Swift source</dt><dd>286</dd></div>
+          <div class="stat"><dt>application folders scanned</dt><dd>5</dd></div>
+          <div class="stat"><dt>results per query max</dt><dd>9</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li>The launcher and ranking engine fit in <strong>286 lines of Swift source</strong>, with no external package dependencies.</li>
+          <li>Beam scans <strong>five application folders</strong> in the background each time the panel opens and adds Finder separately.</li>
+          <li>Fuzzy search shows <strong>up to nine results</strong> and gives frequently opened apps a ranking boost. Type <code>vsc</code> to find Visual Studio Code.</li>
+          <li>Use the arrow keys and Enter, Command-1 through Command-9, or the mouse to open an app. Command-Enter reveals the selected app in Finder.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/beam/gallery-1.webp" alt="Screenshot of the Beam search bar with the query sa and nine matching apps in Liquid Glass" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Searching for apps with Safari selected</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/beam/gallery-2.webp" alt="List of Beam keyboard shortcuts" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Keyboard shortcuts for the launcher</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/beam/gallery-3.webp" alt="Diagram: Carbon hotkey, floating panel, AppIndex, fuzzyScore" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>From hotkey to ranked results</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/beam/gallery-4.webp" alt="Terminal output of swift test passing" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Example output for the BeamCore ranking test</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

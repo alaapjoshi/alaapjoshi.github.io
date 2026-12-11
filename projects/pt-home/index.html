@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PT @Home · Alaap Joshi</title>
+    <meta name="description" content="See how your arm or leg bends during physical therapy at home." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/pt-home/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PT @Home · Alaap Joshi" />
+    <meta property="og:description" content="See how your arm or leg bends during physical therapy at home." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/pt-home/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/pt-home/banner.png" />
+    <meta property="og:image:alt" content="PT @Home, a wearable motion tracking prototype for at-home physical therapy" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Wearable prototype</p>
+        <h1 class="hero__title">PT @Home</h1>
+        <p class="hero__lede">PT @Home helps people doing physical therapy at home visualize how their arm or leg bends on a live 3D avatar.</p>
+        <ul class="tags" aria-label="Technologies"><li>React</li><li>Three.js</li><li>Web Bluetooth</li><li>Arduino</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/PT-Home">GitHub</a>
+          <a class="btn" href="https://devpost.com/software/pt-home">Devpost</a>
+          <a class="btn" href="https://github.com/alaapjoshi/rehab-tracker">Rehab Tracker source</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/pt-home/banner.png" alt="PT @Home, a wearable motion tracking prototype for at-home physical therapy" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Motion sensors</dt><dd>2</dd></div>
+          <div class="stat"><dt>Target sample rate</dt><dd>20 Hz</dd></div>
+          <div class="stat"><dt>Samples per recording buffer</dt><dd>12,000</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>2 MPU6050 sensors</strong> capture motion on either side of a joint and drive the avatar in arm or leg mode.</li>
+          <li><strong>Up to 20 Hz</strong> sampling streams motion from the Feather to the browser over Bluetooth Low Energy.</li>
+          <li><strong>12,000 samples per recording buffer</strong> can be exported as CSV with accelerometer readings, gyroscope readings, and estimated bend.</li>
+          <li><strong>Live rep counting</strong> uses separate count and reset thresholds so small movements near the count threshold are less likely to register twice.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/pt-home/gallery-1.webp" alt="Screenshot of the PT @Home web app in its disconnected state, with the 3D avatar, toolbar buttons, and Live data panel showing 0.0 degrees and 0 reps" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The web app before connecting: 3D avatar, toolbar, and live data panel</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/pt-home/gallery-2.webp" alt="Wiring diagram of two MPU6050 sensors sharing the Feather&#x27;s power, ground, SDA, and SCL lines, with AD0 tied to GND on sensor A and 3V on sensor B" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Wiring: two IMUs on one I²C bus, addresses 0x68 and 0x69 set by AD0</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/pt-home/gallery-3.webp" alt="Five-stage pipeline from two MPU6050 sensors through the Feather and Web Bluetooth to sensor fusion and the 3D avatar, with the 13-value BLE packet format below" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Sensor-to-screen pipeline at 20 Hz and the BLE packet format</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/pt-home/gallery-4.webp" alt="Three cards: complementary filter formula, relative angle formula, and a rep counting plot with 65 degree count and 25 degree re-arm lines" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The three steps that turn sensor data into an angle and a rep count</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

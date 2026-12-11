@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ghost Signal · Alaap Joshi</title>
+    <meta name="description" content="A terminal exhibit where visitors piece together a lost TV broadcast from two recordings." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/ghost-signal/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ghost Signal · Alaap Joshi" />
+    <meta property="og:description" content="A terminal exhibit where visitors piece together a lost TV broadcast from two recordings." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/ghost-signal/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/ghost-signal/banner.png" />
+    <meta property="og:image:alt" content="Ghost Signal, an interactive teletext exhibit" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Kiroween 2026 · Resurrection</p>
+        <h1 class="hero__title">Ghost Signal</h1>
+        <p class="hero__lede">Ghost Signal is a terminal exhibit where visitors piece together a fictional TV station’s last teletext broadcast from two partial recordings.</p>
+        <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js 20+</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/ghost-signal">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/ghost-signal/banner.png" alt="Ghost Signal, an interactive teletext exhibit" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Playable pages</dt><dd>3</dd></div>
+          <div class="stat"><dt>Recovery cases</dt><dd>1,200</dd></div>
+          <div class="stat"><dt>Passing tests</dt><dd>15</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>3 playable pages</strong> trace Bracken Community Television’s final broadcast, from the intact bulletin to the damaged sign-off.</li>
+          <li><strong>1,200 recovery cases</strong> check every row position across 200 seeded pages.</li>
+          <li><strong>15 passing tests</strong> cover the CLI replay, retuning, checksum failures, and repair limits.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/ghost-signal/gallery-1.webp" alt="Flow diagram showing page 404 tuning, backup mixing, XOR recovery and SHA-256 verification" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The four steps from tuning page 404 to accepting a verified repair.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/ghost-signal/gallery-2.webp" alt="Terminal excerpts showing page 404 progressing from three rows to six verified rows, including the restored XOR line" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Page 404 replay excerpts checked by the CLI test.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -206,20 +206,15 @@
             </div>
           </dl>
 
-          <!-- Featured: copies of the first four cards in #projects, so keep the two in sync -->
+          <!-- Featured projects also appear in the projects grid. -->
           <aside class="featured" aria-label="Featured projects">
             <p class="featured__label"><a href="#projects">Projects</a></p>
             <ul class="featured__list">
               <li class="spot">
                 <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>1st Place Overall · MontyHacks VII</p>
-                <p class="spot__title">Haven</p>
-                <p class="spot__body">
-                  DIY home security. An Arduino ultrasonic sensor trips the alarm, a webcam running
-                  YOLOv5 captures detections, and both stream through Firebase to a React Native app.
-                </p>
-                <ul class="tags">
-                  <li>React Native</li><li>YOLOv5</li><li>Arduino</li><li>Firebase</li>
-                </ul>
+                <p class="spot__title"><a href="projects/haven/">Haven</a></p>
+                <p class="spot__body">Review distance alarms and webcam snapshots in a DIY home security app.</p>
+                <ul class="tags" aria-label="Technologies"><li>Arduino</li><li>React Native</li><li>Firebase</li><li>YOLOv5</li></ul>
                 <div class="card__links">
                   <a href="https://github.com/alaapjoshi/Haven" target="_blank" rel="noopener" aria-label="Code for Haven">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
                   <a href="https://devpost.com/software/haven-nruqbz" target="_blank" rel="noopener" aria-label="Devpost page for Haven">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
@@ -243,28 +238,18 @@
               </li>
               <li class="spot">
                 <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>2nd Place Overall · MontyHacks VI</p>
-                <p class="spot__title">ZardonVision</p>
-                <p class="spot__body">
-                  A voice-controlled accessibility app for visually impaired users. It uses OCR and
-                  object detection to describe the scene out loud.
-                </p>
-                <ul class="tags">
-                  <li>SwiftUI</li><li>UIKit</li><li>Flask</li><li>PyTorch</li>
-                </ul>
+                <p class="spot__title"><a href="projects/zardon-vision/">Zardon Vision</a></p>
+                <p class="spot__body">Reads printed text and describes photos aloud for people with low vision.</p>
+                <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>Flask</li><li>ViT-GPT2</li></ul>
                 <div class="card__links">
                   <a href="https://devpost.com/software/zardon-vision" target="_blank" rel="noopener" aria-label="Devpost page for ZardonVision">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
                 </div>
               </li>
               <li class="spot">
                 <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>2nd Place · MEGA Hackathon 2023</p>
-                <p class="spot__title">SustainableSwap</p>
-                <p class="spot__body">
-                  A marketplace for used electronics parts. It shows the drive time to each listing and
-                  maps nearby repair shops, so working parts get reused.
-                </p>
-                <ul class="tags">
-                  <li>React Native</li><li>Expo</li><li>Firebase</li><li>Google Maps APIs</li>
-                </ul>
+                <p class="spot__title"><a href="projects/sustainableswap/">SustainableSwap</a></p>
+                <p class="spot__body">Find used electronics parts and nearby shops to repair your devices.</p>
+                <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>Google Maps</li></ul>
                 <div class="card__links">
                   <a href="https://github.com/alaapjoshi/SustainableSwap" target="_blank" rel="noopener" aria-label="Code for SustainableSwap">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
                   <a href="https://devpost.com/software/sustainableswap" target="_blank" rel="noopener" aria-label="Devpost page for SustainableSwap">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
@@ -405,20 +390,17 @@
               <button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
               <button class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
               <button class="filter" data-filter="backend" aria-pressed="false">Backend</button>
+              <button class="filter" data-filter="web" aria-pressed="false">Web</button>
+              <button class="filter" data-filter="desktop" aria-pressed="false">Desktop / CLI</button>
             </div>
           </div>
 
           <div class="grid" id="project-grid">
             <article class="card reveal" data-tags="winner ml mobile hardware">
               <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>1st Place Overall · MontyHacks VII</p>
-              <h3 class="card__title">Haven</h3>
-              <p class="card__body">
-                DIY home security. An Arduino ultrasonic sensor trips the alarm, a webcam running
-                YOLOv5 captures detections, and both stream through Firebase to a React Native app.
-              </p>
-              <ul class="tags">
-                <li>React Native</li><li>YOLOv5</li><li>Arduino</li><li>Firebase</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/haven/">Haven</a></h3>
+              <p class="card__body">Review distance alarms and webcam snapshots in a DIY home security app.</p>
+              <ul class="tags" aria-label="Technologies"><li>Arduino</li><li>React Native</li><li>Firebase</li><li>YOLOv5</li></ul>
               <div class="card__links">
                 <a href="https://github.com/alaapjoshi/Haven" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
                 <a href="https://devpost.com/software/haven-nruqbz" target="_blank" rel="noopener">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
@@ -444,14 +426,9 @@
 
             <article class="card reveal" data-tags="winner ml mobile">
               <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>2nd Place Overall · MontyHacks VI</p>
-              <h3 class="card__title">ZardonVision</h3>
-              <p class="card__body">
-                A voice-controlled accessibility app for visually impaired users. It uses OCR and
-                object detection to describe the scene out loud.
-              </p>
-              <ul class="tags">
-                <li>SwiftUI</li><li>UIKit</li><li>Flask</li><li>PyTorch</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/zardon-vision/">Zardon Vision</a></h3>
+              <p class="card__body">Reads printed text and describes photos aloud for people with low vision.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>Flask</li><li>ViT-GPT2</li></ul>
               <div class="card__links">
                 <a href="https://devpost.com/software/zardon-vision" target="_blank" rel="noopener">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
               </div>
@@ -459,14 +436,9 @@
 
             <article class="card reveal" data-tags="winner mobile">
               <p class="badge"><svg class="icon"><use href="#icon-trophy" /></svg>2nd Place · MEGA Hackathon 2023</p>
-              <h3 class="card__title">SustainableSwap</h3>
-              <p class="card__body">
-                A marketplace for used electronics parts. It shows the drive time to each listing and
-                maps nearby repair shops, so working parts get reused.
-              </p>
-              <ul class="tags">
-                <li>React Native</li><li>Expo</li><li>Firebase</li><li>Google Maps APIs</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/sustainableswap/">SustainableSwap</a></h3>
+              <p class="card__body">Find used electronics parts and nearby shops to repair your devices.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>Google Maps</li></ul>
               <div class="card__links">
                 <a href="https://github.com/alaapjoshi/SustainableSwap" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
                 <a href="https://devpost.com/software/sustainableswap" target="_blank" rel="noopener">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
@@ -485,17 +457,11 @@
               </ul>
             </article>
 
-            <article class="card reveal" data-tags="hardware">
+            <article class="card reveal" data-tags="hardware web">
               <p class="badge badge--plain">HackRU Fall 2026</p>
-              <h3 class="card__title">PT@Home</h3>
-              <p class="card__body">
-                A battery-powered wearable for at-home physical therapy. Two MPU gyroscopes on an
-                nRF52832 board track each exercise, mirror it on a 3D avatar, and let a therapist
-                review progress remotely.
-              </p>
-              <ul class="tags">
-                <li>nRF52832</li><li>MPU gyroscopes</li><li>3D avatar</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/pt-home/">PT @Home</a></h3>
+              <p class="card__body">See how your arm or leg bends during physical therapy at home.</p>
+              <ul class="tags" aria-label="Technologies"><li>React</li><li>Three.js</li><li>Web Bluetooth</li><li>Arduino</li></ul>
               <div class="card__links">
                 <a href="https://devpost.com/software/pt-home" target="_blank" rel="noopener">Devpost<svg class="icon"><use href="#icon-arrow" /></svg></a>
               </div>
@@ -503,15 +469,9 @@
 
             <article class="card reveal" data-tags="backend">
               <p class="badge badge--plain">Personal project</p>
-              <h3 class="card__title">Payments Ledger</h3>
-              <p class="card__body">
-                A double-entry ledger with idempotency keys, so retries never double-charge and a
-                reused key with a new amount is rejected. A 5-thread test shows spends cannot
-                overdraw, and a reconcile check verifies entries net to zero.
-              </p>
-              <ul class="tags">
-                <li>Python</li><li>SQLite</li><li>Idempotency</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/payments-ledger/">Payments Ledger</a></h3>
+              <p class="card__body">A ledger for developers learning how payments avoid duplicate charges and overdrafts.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQLite</li><li>unittest</li></ul>
               <div class="card__links">
                 <a href="https://github.com/alaapjoshi/payments-ledger" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
               </div>
@@ -519,23 +479,129 @@
 
             <article class="card reveal" data-tags="backend">
               <p class="badge badge--plain">Personal project</p>
-              <h3 class="card__title">Durable Job Queue</h3>
-              <p class="card__body">
-                A SQLite job queue with atomic claims, expiring leases that recover crashed
-                workers, backoff retries, a dead-letter state, and a token-bucket rate limiter.
-                Retry and crash-recovery paths are tested with an injected clock.
-              </p>
-              <ul class="tags">
-                <li>Python</li><li>SQLite</li><li>Rate limiting</li>
-              </ul>
+              <h3 class="card__title"><a href="projects/durable-job-queue/">Durable Job Queue</a></h3>
+              <p class="card__body">Schedule and retry background jobs in Python with SQLite.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQLite</li><li>unittest</li></ul>
               <div class="card__links">
                 <a href="https://github.com/alaapjoshi/durable-job-queue" target="_blank" rel="noopener">Code<svg class="icon"><use href="#icon-arrow" /></svg></a>
               </div>
             </article>
+
+            <article class="card reveal" data-tags="winner ml mobile">
+              <p class="badge"><svg class="icon" aria-hidden="true"><use href="#icon-trophy" /></svg>Innovator’s Excellence Award · YouthCodeX 2023</p>
+              <h3 class="card__title"><a href="projects/cropprophet/">CropProphet</a></h3>
+              <p class="card__body">Helps growers explore crop risks, understand local forecasts, and share tips.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>OpenAI</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="mobile hardware">
+              <p class="badge badge--plain">iOS companion app</p>
+              <h3 class="card__title"><a href="projects/glance/">Glance</a></h3>
+              <p class="card__body">Take photos, record, and import media from HeyCyan glasses on your iPhone.</p>
+              <ul class="tags" aria-label="Technologies"><li>SwiftUI</li><li>CoreBluetooth</li><li>WidgetKit</li><li>App Intents</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="winner ml mobile">
+              <p class="badge"><svg class="icon" aria-hidden="true"><use href="#icon-trophy" /></svg>Track Winner · MEGA Hackathon 2023 Summer</p>
+              <h3 class="card__title"><a href="projects/glob-ed/">Glob-ED</a></h3>
+              <p class="card__body">Students can ask an AI tutor questions and browse volunteer teacher profiles.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>OpenAI API</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop hardware">
+              <p class="badge badge--plain">macOS utility</p>
+              <h3 class="card__title"><a href="projects/joymenu/">JoyMenu</a></h3>
+              <p class="card__body">Launch Mac apps from the couch with your game controller.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>GameController</li><li>IOBluetooth</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="ml mobile">
+              <p class="badge badge--plain">Mobile wellness prototype</p>
+              <h3 class="card__title"><a href="projects/mindwell/">MindWell</a></h3>
+              <p class="card__body">Log your mood, chat with AI, and play meditation music.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>Python</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="ml web">
+              <p class="badge badge--plain">Web app</p>
+              <h3 class="card__title"><a href="projects/paperpilot/">PaperPilot</a></h3>
+              <p class="card__body">Draw an instrument on paper and play it with a webcam.</p>
+              <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>MediaPipe</li><li>Gemini</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="winner ml web">
+              <p class="badge"><svg class="icon" aria-hidden="true"><use href="#icon-trophy" /></svg>hackPHS 2022 · Best Domain Name</p>
+              <h3 class="card__title"><a href="projects/portel/">Portel</a></h3>
+              <p class="card__body">A browser chatbot that keeps track of casual conversations and tags each message by mood.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>Flask</li><li>OpenAI</li><li>jQuery</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="ml mobile web">
+              <p class="badge badge--plain">Expo app demo</p>
+              <h3 class="card__title"><a href="projects/react-native-chatbot/">React Native Chatbot</a></h3>
+              <p class="card__body">A simple chat app for developers learning to call the OpenAI API from React Native.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Axios</li><li>OpenAI API</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="mobile">
+              <p class="badge badge--plain">Android robotics scouting app</p>
+              <h3 class="card__title"><a href="projects/scouter-app-2023/">Scouter App 2023</a></h3>
+              <p class="card__body">Robotics scouts log match performance and share reports by QR code.</p>
+              <ul class="tags" aria-label="Technologies"><li>Android Studio</li><li>Java</li><li>XML</li><li>ZXing</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="winner ml mobile">
+              <p class="badge"><svg class="icon" aria-hidden="true"><use href="#icon-trophy" /></svg>PeddieHacks 2023 Solo Prize</p>
+              <h3 class="card__title"><a href="projects/techcycle/">TechCycle</a></h3>
+              <p class="card__body">Find, list, and price spare electronics parts for repair and resale.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li><li>Node.js</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop">
+              <p class="badge badge--plain">Native macOS launcher</p>
+              <h3 class="card__title"><a href="projects/beam/">Beam</a></h3>
+              <p class="card__body">Find and open Mac apps with Command-Space and a few letters.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>AppKit</li><li>Carbon</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop">
+              <p class="badge badge--plain">macOS menu bar app</p>
+              <h3 class="card__title"><a href="projects/clipkeep/">Clipkeep</a></h3>
+              <p class="card__body">Find and reuse recent text copies from your Mac menu bar.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>AppKit</li><li>Foundation</li><li>Make</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop hardware">
+              <p class="badge badge--plain">macOS utility</p>
+              <h3 class="card__title"><a href="projects/fan-blast/">Fan Blast</a></h3>
+              <p class="card__body">Load your Mac’s CPU to hear the fans and check how your cooling responds.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>macOS</li><li>GNU Make</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop">
+              <p class="badge badge--plain">Kiroween 2026 · Resurrection</p>
+              <h3 class="card__title"><a href="projects/ghost-signal/">Ghost Signal</a></h3>
+              <p class="card__body">A terminal exhibit where visitors piece together a lost TV broadcast from two recordings.</p>
+              <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js 20+</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="mobile">
+              <p class="badge badge--plain">FRC scouting app</p>
+              <h3 class="card__title"><a href="projects/robowatch/">RoboWatch</a></h3>
+              <p class="card__body">Record robot performance and pit observations on your phone for FIRST Robotics Competition.</p>
+              <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firestore</li></ul>
+            </article>
+
+            <article class="card reveal" data-tags="desktop">
+              <p class="badge badge--plain">Native macOS app</p>
+              <h3 class="card__title"><a href="projects/snip/">Snip</a></h3>
+              <p class="card__body">Cut unwanted sections from a video and export an MP4 on your Mac.</p>
+              <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>AVFoundation</li><li>SwiftPM</li></ul>
+            </article>
           </div>
           <p class="empty" id="project-empty" hidden>No projects match that filter.</p>
 
-          <!-- Smaller hackathon wins -->
+          <!-- Additional award links -->
           <h3 class="subhead">More hackathon wins</h3>
           <ul class="wins">
             <li class="reveal">

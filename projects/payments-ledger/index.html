@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payments Ledger · Alaap Joshi</title>
+    <meta name="description" content="A ledger for developers learning how payments avoid duplicate charges and overdrafts." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/payments-ledger/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Payments Ledger · Alaap Joshi" />
+    <meta property="og:description" content="A ledger for developers learning how payments avoid duplicate charges and overdrafts." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/payments-ledger/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/payments-ledger/banner.png" />
+    <meta property="og:image:alt" content="Payments Ledger" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Learning project</p>
+        <h1 class="hero__title">Payments Ledger</h1>
+        <p class="hero__lede">Payments Ledger is a Python project for developers learning how payment systems prevent duplicate charges and overdrafts with SQLite.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQLite</li><li>unittest</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/payments-ledger">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/payments-ledger/banner.png" alt="Payments Ledger" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Entries per transfer</dt><dd>2</dd></div>
+          <div class="stat"><dt>Concurrent spenders tested</dt><dd>5</dd></div>
+          <div class="stat"><dt>Passing tests</dt><dd>4</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>2 entries per transfer.</strong> Each transfer records equal and opposite amounts. Reconciliation checks the entry count per transfer and that all entries sum to zero.</li>
+          <li><strong>5 concurrent spenders.</strong> In the race test, one transfer succeeds and four are rejected for insufficient funds.</li>
+          <li><strong>4 tests.</strong> The suite covers safe retries, conflicting key reuse, overdraft rejection, and concurrent spending.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/payments-ledger/gallery-1.webp" alt="Idempotent transfers and overdraft protection" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Demo output</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/payments-ledger/gallery-2.webp" alt="A 5-thread race cannot overdraw an account" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Test output</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

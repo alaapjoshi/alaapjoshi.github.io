@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaperPilot · Alaap Joshi</title>
+    <meta name="description" content="Draw an instrument on paper and play it with a webcam." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/paperpilot/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PaperPilot · Alaap Joshi" />
+    <meta property="og:description" content="Draw an instrument on paper and play it with a webcam." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/paperpilot/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/paperpilot/banner.png" />
+    <meta property="og:image:alt" content="PaperPilot, a webcam-powered instrument you draw on paper" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Web app</p>
+        <h1 class="hero__title">PaperPilot</h1>
+        <p class="hero__lede">PaperPilot lets anyone with a pen, paper and a webcam draw a musical instrument and play it by tapping the page.</p>
+        <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>MediaPipe</li><li>Gemini</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/PaperPilot">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/paperpilot/banner.png" alt="PaperPilot, a webcam-powered instrument you draw on paper" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Controls per AI scan, max</dt><dd>32</dd></div>
+          <div class="stat"><dt>Fingertips supported</dt><dd>10</dd></div>
+          <div class="stat"><dt>Test cases</dt><dd>55</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>Up to 32 controls per AI scan.</strong> Turn boxes into piano keys, circles into drums and triangles into marimba notes, then change the assignments in the app.</li>
+          <li><strong>Up to 10 fingertips.</strong> Play with one index finger, both index fingers or all fingertips. Mouse and keyboard input also work.</li>
+          <li><strong>55 test cases</strong> cover tap detection, shape tracing, hand tracking, audio and more.</li>
+          <li>Play a song or a one-button runner, control a 3D bracket with paper, or pinch to manipulate a cube.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <video controls playsinline preload="none" poster="../../assets/projects/paperpilot/gallery-1.webp" width="1200" height="750" aria-label="Animation: a drawing on paper is scanned by Gemini, every shape is labeled as an instrument, then keys and drums light up as they are tapped"><source src="../../assets/projects/paperpilot/gallery-1.mp4" type="video/mp4"></video>
+            <figcaption>Scan a drawing and tap the shapes to play.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/paperpilot/gallery-2.webp" alt="Play tab with a scanned sheet of piano keys, drums and triangles, and a panel listing each shape with an instrument and note menu" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Change the instrument or note assigned to a shape.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/paperpilot/gallery-3.webp" alt="Game tab in Song mode with the scanned sheet, one piano key shown as the next note, and score, streak and time counters" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Play the highlighted notes in Song mode.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/paperpilot/gallery-4.webp" alt="CAD tab with the scanned sheet next to a 3D bracket model and a Desk controls panel for JOY, ZOOM and HOME" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Orbit, zoom and reset a 3D bracket with paper controls.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

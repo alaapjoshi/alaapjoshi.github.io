@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zardon Vision · Alaap Joshi</title>
+    <meta name="description" content="Reads printed text and describes photos aloud for people with low vision." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/zardon-vision/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Zardon Vision · Alaap Joshi" />
+    <meta property="og:description" content="Reads printed text and describes photos aloud for people with low vision." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/zardon-vision/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/zardon-vision/banner.png" />
+    <meta property="og:image:alt" content="Zardon Vision, second place overall at MontyHacks VI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">MontyHacks VI</p>
+        <h1 class="hero__title">Zardon Vision</h1>
+        <p class="hero__lede">Zardon Vision is an iOS app that reads printed text and describes photos aloud for people with low vision.</p>
+        <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>Flask</li><li>ViT-GPT2</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/zardon-vision">GitHub</a>
+          <a class="btn" href="https://devpost.com/software/zardon-vision">Devpost</a>
+          <a class="btn" href="https://devpost.com/software/zardon-vision-1rs6n2">Devpost · PantherHack</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/zardon-vision/banner.png" alt="Zardon Vision, second place overall at MontyHacks VI" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>Overall at MontyHacks VI</dt><dd>2nd</dd></div>
+          <div class="stat"><dt>Lines of Swift</dt><dd>1,319</dd></div>
+          <div class="stat"><dt>Voice actions</dt><dd>6</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>2nd overall</strong> at MontyHacks VI.</li>
+          <li><strong>1,319 lines of Swift</strong> implement the iOS app, including on-device document scanning and text-to-speech.</li>
+          <li><strong>6 voice actions</strong> open Home, OCR, Object Rec, Depth, or Faces, or stop listening.</li>
+          <li><strong>Spoken photo captions</strong> use a ViT-GPT2 model served by Flask.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-1.webp" alt="Zardon Vision home screen with large red buttons for Panic, Text Recognition, Object Recognition, and Human Help Center" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Home screen with large, high-contrast buttons and a tab bar</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-2.webp" alt="Terminal running python server.py, then a curl upload of coast.jpg returning the caption a large body of water with mountains" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Server started, then a photo uploaded with curl and a caption returned</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-3.webp" alt="Three steps: Scan with the VisionKit document camera, Recognize with Apple Vision, Read aloud with an en-US voice" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Scan, recognize, and read aloud, all on the phone</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-4.webp" alt="Human Help Center list of six sample helpers, two marked Not available, with video icons for the rest" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Human Help Center listing sample helpers and their availability</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-5.webp" alt="Profile for the sample helper Bob Johnson with availability, time zone, bio, hobbies, social handle, and a Call button" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>A sample helper profile with a Call button</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/zardon-vision/gallery-6.webp" alt="Architecture diagram linking the iOS app to Apple Vision, the Flask server with ViT-GPT2, FaceTime, and AVSpeechSynthesizer" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>How the app, the captioning server, and speech fit together</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

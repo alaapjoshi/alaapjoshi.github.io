@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Durable Job Queue · Alaap Joshi</title>
+    <meta name="description" content="Schedule and retry background jobs in Python with SQLite." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/durable-job-queue/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Durable Job Queue · Alaap Joshi" />
+    <meta property="og:description" content="Schedule and retry background jobs in Python with SQLite." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/durable-job-queue/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/durable-job-queue/banner.png" />
+    <meta property="og:image:alt" content="Durable Job Queue" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">Python library</p>
+        <h1 class="hero__title">Durable Job Queue</h1>
+        <p class="hero__lede">Durable Job Queue helps Python developers schedule background jobs, recover work after a worker crash, and retry failures using SQLite.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQLite</li><li>unittest</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/durable-job-queue">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/durable-job-queue/banner.png" alt="Durable Job Queue" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>passing tests</dt><dd>5</dd></div>
+          <div class="stat"><dt>third-party Python dependencies</dt><dd>0</dd></div>
+          <div class="stat"><dt>lines of Python</dt><dd>38</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>38 lines of Python</strong> implement the queue and a standalone token-bucket rate limiter.</li>
+          <li><strong>0 third-party Python dependencies.</strong> The queue uses the standard library's <code>sqlite3</code> module.</li>
+          <li><strong>5 passing tests</strong> cover retry backoff and dead-lettering, lease expiry, duplicate claims during an active lease, delayed jobs, and token-bucket refill.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/durable-job-queue/gallery-1.webp" alt="Terminal output of demo.py showing resize-image failing three times with 2s and 4s backoff and then dead-lettering while send-email completes" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The demo retries a failing job while a healthy job completes.</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/durable-job-queue/gallery-2.webp" alt="Terminal output of python3 -m unittest -v showing five passing tests and OK" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The test suite checks queue and rate-limiter behavior.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portel · Alaap Joshi</title>
+    <meta name="description" content="A browser chatbot that keeps track of casual conversations and tags each message by mood." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/portel/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portel · Alaap Joshi" />
+    <meta property="og:description" content="A browser chatbot that keeps track of casual conversations and tags each message by mood." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/portel/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/portel/banner.png" />
+    <meta property="og:image:alt" content="Portel, a hackPHS 2022 browser chatbot" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">hackPHS 2022 · Best Domain Name</p>
+        <h1 class="hero__title">Portel</h1>
+        <p class="hero__lede">Portel is a browser chatbot for casual conversations, designed to reply in a friendly voice, keep a transcript, and tag each incoming message by mood.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>Flask</li><li>OpenAI</li><li>jQuery</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/Portel">GitHub</a>
+          <a class="btn" href="https://devpost.com/software/portel-g5l0pi">Devpost</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/portel/banner.png" alt="Portel, a hackPHS 2022 browser chatbot" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>hackathon award</dt><dd>1</dd></div>
+          <div class="stat"><dt>lines of code</dt><dd>1.1k</dd></div>
+          <div class="stat"><dt>commits</dt><dd>9</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li><strong>1 hackathon award.</strong> Portel won Best Domain Name at hackPHS 2022 for secondmind.tech.</li>
+          <li><strong>7 mood options.</strong> The classifier prompt lists happy, sad, angry, calm, worried, scared, and neutral.</li>
+          <li><strong>2 model calls per message.</strong> The first classifies the message, and the second generates a reply using the full transcript.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-1.webp" alt="Portel chat page with a gradient background, a greeting bubble, and a message field" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The local chat page with the greeting and message field</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-2.webp" alt="Diagram of a message going from the browser to the Flask server, then to a mood call, a reply call, and local files" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>How one message moves through Flask, two model calls, and the local files</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-3.webp" alt="Python code that seeds prompt.txt and appends each turn to it" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The transcript in prompt.txt, seeded at startup and appended on every message</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-4.webp" alt="Python code for get_sentiment that classifies a message and appends the label to emotions.txt" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The mood classification call that writes to emotions.txt</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-5.webp" alt="Portel chat page with a pink gradient background from the hackPHS 2022 demo" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Screenshot from the Devpost submission, pink theme</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/portel/gallery-6.webp" alt="Portel chat page with a dark card on a dark pink background" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Screenshot from the Devpost submission, dark theme from the demo</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

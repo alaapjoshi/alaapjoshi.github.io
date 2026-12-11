@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JoyMenu · Alaap Joshi</title>
+    <meta name="description" content="Launch Mac apps from the couch with your game controller." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/joymenu/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="JoyMenu · Alaap Joshi" />
+    <meta property="og:description" content="Launch Mac apps from the couch with your game controller." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/joymenu/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/joymenu/banner.png" />
+    <meta property="og:image:alt" content="JoyMenu, a macOS menu-bar app for launching apps with a game controller" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">macOS utility</p>
+        <h1 class="hero__title">JoyMenu</h1>
+        <p class="hero__lede">JoyMenu turns your controller’s Home button into a full-screen app launcher for using your Mac from the couch.</p>
+        <ul class="tags" aria-label="Technologies"><li>Swift</li><li>SwiftUI</li><li>GameController</li><li>IOBluetooth</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/JoyMenu">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/joymenu/banner.png" alt="JoyMenu, a macOS menu-bar app for launching apps with a game controller" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>third-party dependencies</dt><dd>0</dd></div>
+          <div class="stat"><dt>unit tests</dt><dd>3</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li>Open the launcher from the background with Home, browse tiles with the D-pad or left stick, and press A to launch an app.</li>
+          <li>Scan for nearby Bluetooth gamepads, attempt pairing one at a time, and see connected controllers’ battery levels when available.</li>
+          <li>Build with <strong>0 third-party dependencies</strong>. JoyMenu uses Apple frameworks for the interface, controller input, and pairing.</li>
+          <li><strong>3 unit tests</strong> cover controller detection by name and Bluetooth device class, plus tile navigation at the ends of the row.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/joymenu/gallery-1.webp" alt="Flow diagram showing controller input passing through ControllerHub and AppModel to launch an app" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>From Home button to app launch</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/joymenu/gallery-2.webp" alt="Flow diagram showing Bluetooth discovery, gamepad filtering, queued pairing, and scan resumption" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>Bluetooth discovery and pairing</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

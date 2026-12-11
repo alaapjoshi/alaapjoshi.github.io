@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clipkeep · Alaap Joshi</title>
+    <meta name="description" content="Find and reuse recent text copies from your Mac menu bar." />
+    <link rel="canonical" href="https://alaapjoshi.github.io/projects/clipkeep/" />
+    <meta name="theme-color" content="#070a1c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Clipkeep · Alaap Joshi" />
+    <meta property="og:description" content="Find and reuse recent text copies from your Mac menu bar." />
+    <meta property="og:url" content="https://alaapjoshi.github.io/projects/clipkeep/" />
+    <meta property="og:image" content="https://alaapjoshi.github.io/assets/projects/clipkeep/banner.png" />
+    <meta property="og:image:alt" content="Clipkeep, a clipboard history app for the macOS menu bar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav is-scrolled project-nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="../../" aria-label="Alaap Joshi, home">AJ</a>
+        <nav aria-label="Main">
+          <ul class="nav__links">
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a class="nav__resume" href="../../assets/Alaap_Joshi_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container project-detail" id="main">
+      <header class="project-intro">
+        <p class="eyebrow">macOS menu bar app</p>
+        <h1 class="hero__title">Clipkeep</h1>
+        <p class="hero__lede">Clipkeep keeps your last 50 unique text copies in the macOS menu bar so you can find and reuse them while you work.</p>
+        <ul class="tags" aria-label="Technologies"><li>Swift</li><li>AppKit</li><li>Foundation</li><li>Make</li></ul>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://github.com/alaapjoshi/clipkeep">GitHub</a>
+        </div>
+      </header>
+      <figure class="project-figure">
+        <img class="project-banner" src="../../assets/projects/clipkeep/banner.png" alt="Clipkeep, a clipboard history app for the macOS menu bar" width="1280" height="640" fetchpriority="high" />
+      </figure>
+      <section class="project-section" aria-labelledby="highlights">
+        <h2 class="section__title" id="highlights">Highlights</h2>
+        <dl class="stats">
+          <div class="stat"><dt>history entries</dt><dd>50</dd></div>
+          <div class="stat"><dt>lines of Swift</dt><dd>109</dd></div>
+          <div class="stat"><dt>self-test assertions</dt><dd>5</dd></div>
+        </dl>
+        <ul class="project-highlights">
+          <li>Keeps up to <strong>50 unique text entries</strong>, newest first. Click an entry or press <strong>1–9</strong> while the menu is open to copy it again.</li>
+          <li>Runs as a menu-bar app in <strong>109 lines of Swift</strong>, with no Dock icon or third-party dependencies.</li>
+          <li>Checks <strong>5 history rules</strong> in its self-test: ordering, duplicate handling, capacity, blank input, and clearing.</li>
+          <li>Skips copies marked concealed or transient and saves history across launches. Choose <strong>Clear history</strong> to clear the list and remove the saved file.</li>
+        </ul>
+      </section>
+      <section class="project-section" aria-labelledby="gallery">
+        <h2 class="section__title" id="gallery">Gallery</h2>
+        <div class="project-gallery">
+          <figure class="project-figure">
+            <img src="../../assets/projects/clipkeep/gallery-1.webp" alt="Flow diagram showing pasteboard polling, copy filtering, history updates, and JSON storage" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>How Clipkeep processes a copy and saves it to disk</figcaption>
+          </figure>
+          <figure class="project-figure">
+            <img src="../../assets/projects/clipkeep/gallery-2.webp" alt="Terminal showing make test and the documented output selftest ok" width="1200" height="750" loading="lazy" decoding="async" />
+            <figcaption>The documented result of the history self-test</figcaption>
+          </figure>
+        </div>
+      </section>
+      <footer class="project-footer">
+        <a class="btn" href="../../#projects">← All projects</a>
+      </footer>
+    </main>
+  </body>
+</html>
