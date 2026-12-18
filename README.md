@@ -110,7 +110,7 @@ flowchart LR
 
 ## Author
 
-**Alaap Joshi** - Computer Science + Data Science, Rutgers University-New Brunswick
+**Alaap Joshi** - Computer Science (Data Science minor), Rutgers University-New Brunswick
 [GitHub](https://github.com/alaapjoshi) | [LinkedIn](https://linkedin.com/in/alaapjoshi)
 
 ## License
